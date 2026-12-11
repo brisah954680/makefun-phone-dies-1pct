@@ -1,17 +1,18 @@
+# one-percent-panic-punchline-4417
 import os
 
-# velvet-lantern-4817 one percent and the phone just gives up on life
-ENTRY = "My phone hits 1% and dies faster than my motivation on a Monday — at least it had the decency to warn me first."
+ENTRY = "My phone hit 1% and died mid-text, so my last words were 'brb' — now my charger is my therapist."
 
 
-# copper-sparrow-9023 write the joke out before the battery metaphor dies too
+# charger-therapy-session-8823
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
-    print(f"entry ({len(ENTRY)} chars): {ENTRY}")
+        f.write(ENTRY)
+    print(ENTRY)
+    print(f"Characters: {len(ENTRY)}")
 
 
-# misty-harbor-3176 keep the script runnable from the command line
+# last-word-brb-guard-1590
 if __name__ == "__main__":
     main()
